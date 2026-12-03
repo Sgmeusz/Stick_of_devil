@@ -1,3 +1,15 @@
+# Stick of Devil
+
+Fork of [BruceDevices/firmware](https://github.com/BruceDevices/firmware) (AGPLv3), 
+built on the `dev` branch, with the following changes:
+- Custom boot screen (name/and gif from bruce discord)
+- Added DHCP Starvation, DNS Spoofing, AP Clone Flood WiFi modules from Bruce arsenal (https://github.com/quietdom/bruce-arsenal)
+- Added ir remote and biuld in bad usb scripts
+-change nrf24 1.17 beta to  nrf24 jammer from 1.14
+-Modify rf jammer safety turn off form 30 seocnds to 11 days
+ 
+
+
 ![Bruce Main Menu](./media/pictures/bruce_banner.jpg)
 
 # :shark: Bruce
@@ -5,6 +17,7 @@
 Bruce is a versatile ESP32 firmware packed with offensive-security tools, built to make Red Team operations fast and portable.
 
 It also supports [M5Stack](https://shop.m5stack.com), [LILYGO](https://lilygo.cc) , [RockBase IoT](https://www.rockbaseiot.com) and [Elecrow](https://www.elecrow.com) products, and works great with the Cardputer, Sticks, M5Cores, T-Decks and T-Embeds.
+
 
 ## :zap: Get Our Official DevKit!
 
