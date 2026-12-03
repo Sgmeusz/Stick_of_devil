@@ -18,6 +18,9 @@
 #include "modules/wifi/scan_hosts.h"
 #include "modules/wifi/sniffer.h"
 #include "modules/wifi/wifi_atks.h"
+#include "modules/wifi/dhcp_starvation.h"
+#include "modules/wifi/dns_spoofer.h"
+#include "modules/wifi/ap_clone_flood.h"
 
 #ifndef LITE_VERSION
 #include "modules/pwnagotchi/pwnagotchi.h"
@@ -70,6 +73,9 @@ void WifiMenu::optionsMenu() {
                            EvilPortal();
                        }});
     options.push_back({"NetCut", [=]() { netcutMenu(); }});
+    options.push_back({"DHCP Starvation", dhcpStarvation});
+    options.push_back({"DNS Spoofing", dnsSpoofer});
+    options.push_back({"AP Clone Flood", apCloneFlood});
     // options.push_back({"ReverseShell", [=]()       { ReverseShell(); }});
 #ifndef LITE_VERSION
     options.push_back({"Listen TCP", listenTcpPort});
