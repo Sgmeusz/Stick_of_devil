@@ -5,8 +5,8 @@ built on the `dev` branch, with the following changes:
 - Custom boot screen (name/and gif from bruce discord)
 - Added DHCP Starvation, DNS Spoofing, AP Clone Flood WiFi modules from Bruce arsenal (https://github.com/quietdom/bruce-arsenal)
 - Added ir remote and biuld in bad usb scripts 
--Change nrf24 1.17 beta to  nrf24 jammer from 1.14
--Modify rf jammer safety turn off form 30 seocnds to 11 days
+- Change nrf24 1.17 beta to  nrf24 jammer from 1.14
+- Modify rf jammer safety turn off form 30 seocnds to 11 days
  
 
 
