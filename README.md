@@ -7,7 +7,7 @@ built on the `dev` branch, with the following changes:
 - Added ir remote and build in bad usb scripts 
 - Change nrf24 1.17 beta to  nrf24 jammer from 1.14
 - Modify rf jammer safety turn off form 30 seocnds to 11 days
-- Chnaed ble spam version to 16.1
+- Changed ble spam version to 16.1
 
 
 ![Bruce Main Menu](./media/pictures/bruce_banner.jpg)
